@@ -1,0 +1,66 @@
+#Project category
+        # desktop prooject
+#project title
+         #Banking Autmation
+         
+#User Types
+        #user
+        #admin
+
+#Roles of admin
+#---------------
+#           1.Opening user account
+#           2.Closing user account
+#           3.View user account
+
+#Roles of User:
+#---------------
+        #1.login(authentication)
+        #2.recover password
+        #3.profile update
+        #4.updating account details(password,mobile,email)
+        #5.deposit
+        #6.withrow
+        #7.transfer
+        #8.history
+        #9.balance check
+
+#Front-End
+        #tkinter library(standard library)
+        #PIL library(third party library)
+        
+#Backend(database)
+        #sqlite
+        
+#Tables:
+        #1.accounts
+                 #accounts_acno     integer primary key autoincrement
+                 #accounts_name     text
+                 #accounts_pass     text
+                 #accounts_email    text
+                 #accounts_mobile   text
+                 #accounts_opendate text
+                 #accounts_balance  float
+                 #accounts_gender   text
+                 
+        #2.stmts Table
+                 #stmts_acno        integer
+                 #type              text
+                 #date              text
+                 #stmts_update_bal  float
+                 #stmts_trxnid      text primary key
+
+#workflow:
+#--------
+        #>first  admin need to login using ACN=0 and Pass=admin
+        #>then admin can create user account
+        #>acn,initial pass sent to customer email
+
+        #>user(customer) can login using provieds ACN & pass in email
+        #>user can update profile details
+        #>user can deposit,withdraw,transfer money
+        #>user can check balance and view transaction history
+        #>user can recover password using registered email
+        #>admin can view user account details using ACN
+        #>admin can close user account using ACN
+        #Features to be added in future:
